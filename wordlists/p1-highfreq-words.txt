@@ -1,0 +1,106 @@
+# Day P1-HighFreq 听力 Part 1 高频补漏词表（与现有 day1-day7 零重复，共 103 词）
+# 格式:英文 <|> 释义①(中文 + 英文释义) <|> 例句① <|> 释义② <|> 例句② …
+
+Monday | 星期一 (the first day of the working week) | The new gym class starts on Monday morning.
+Tuesday | 星期二 (the second day of the working week) | Our library stays open late every Tuesday.
+Wednesday | 星期三 (the third day of the working week; 注意中间 d 不发音) | I have a dentist appointment on Wednesday afternoon.
+Thursday | 星期四 (the fourth day of the working week) | The museum offers free entry on Thursday evenings.
+Friday | 星期五 (the fifth day of the working week) | Please hand in your form before Friday noon.
+Saturday | 星期六 (the first day of the weekend) | The farmers' market is held every Saturday.
+Sunday | 星期日 (the second day of the weekend) | Most shops close early on Sunday.
+January | 一月 (the first month of the year) | The winter term begins in early January.
+February | 二月 (the second month of the year; 注意有两个 r) | The conference takes place on 14th February.
+August | 八月 (the eighth month of the year) | Many families go on holiday in August.
+September | 九月 (the ninth month of the year) | University courses usually start in September.
+October | 十月 (the tenth month of the year) | The festival runs from October to November.
+November | 十一月 (the eleventh month of the year) | Rent is due on the first of November.
+December | 十二月 (the twelfth month of the year) | The pool closes for repairs in December.
+fortnight | 两周、十四天 (two weeks) | You can borrow these books for a fortnight.
+schedule | 日程表、时间表 (a timetable of planned events) | Let me check my schedule for next week.
+calendar | 日历、日程表 (a chart showing days and months) | Mark the exam date on your calendar.
+diary | 日记、记事本 (a book for recording daily plans or events) | She wrote the meeting time in her diary.
+appointment | 预约、约定 (a formal arrangement to meet someone) | You need to book an appointment with the doctor.
+deadline | 截止日期 (the latest time by which something must be done) | The deadline for applications is next Friday.
+extension | ① 延期 (extra time allowed) | She asked for a three-day extension on her essay. | ② 分机号、扩建 (a telephone line or added part of a building) | Please call extension 405 for reception.
+accommodation | 住宿、住处 (a place to live or stay; 注意双 c 双 m) | The university provides accommodation for first-year students.
+reservation | 预订、预约 (an arrangement to keep a room or table) | I'd like to make a reservation for two nights.
+corridor | 走廊、过道 (a long passage in a building; 注意双 r) | The restrooms are at the end of the corridor.
+courtyard | 庭院、院子 (an open space surrounded by walls or buildings) | Guests can have breakfast in the sunny courtyard.
+mattress | 床垫 (the soft part of a bed; 注意双 t 双 s) | The hotel room had a very comfortable mattress.
+curtain | 窗帘 (a piece of cloth hanging over a window) | Please draw the curtains before going to sleep.
+radiator | 暖气片、散热器 (a metal device that heats a room) | The radiator in the bedroom wasn't working properly.
+landlord | 房东 (a person who rents out a room or house) | Contact the landlord if the heating breaks down.
+utilities | 水电煤气等公用事业费 (electricity, gas, and water services) | The monthly rent does not include utilities.
+suburb | 郊区 (a residential area outside the city centre) | They moved to a quiet suburb to raise their children.
+allergy | 过敏、过敏症 (a medical reaction to certain foods or substances; 注意双 l) | Please let us know if you have any food allergy.
+ingredient | 原料、配料 (one of the foods used to make a dish) | Fresh ingredients make the soup taste much better.
+dessert | 甜点 (sweet food eaten at the end of a meal; 注意双 s，desert 是沙漠) | Would you like some ice cream for dessert?
+refreshments | 茶点、点心和饮料 (light food and drinks; 常考复数) | Light refreshments will be served during the break.
+cafeteria | 自助餐厅、食堂 (a self-service restaurant) | Students usually have lunch in the campus cafeteria.
+canteen | 食堂、餐厅 (a restaurant in a school or workplace) | The factory canteen serves hot meals at noon.
+cutlery | 餐具（刀叉勺）(knives, forks, and spoons) | Clean plates and cutlery are kept in the kitchen.
+receipt | 收据、发票 (a written proof of payment; 注意 p 不发音) | Keep your receipt in case you want a refund.
+invoice | 发票、账单 (a list of goods or services with prices to pay) | The company sent an invoice for the repair work.
+cash | 现金 (money in coins or notes) | This small cafe only accepts cash.
+credit | 信用、信用卡、学分 (payment by card or university points) | You can pay by debit or credit card.
+discount | 折扣 (a reduction in the usual price) | Students get a twenty percent discount on tickets.
+voucher | 代金券、优惠券 (a ticket that can be exchanged for goods or services) | She used a gift voucher to buy the books.
+budget | 预算 (a plan for how to spend money) | We are travelling on a tight budget this summer.
+currency | 货币 (the system of money used in a country) | You can exchange foreign currency at the airport.
+fee | 费用、会费、报名费 (money paid for a service or membership) | There is a small annual fee to join the club.
+installment | 分期付款 (one of several regular payments; 英式也可拼作 instalment) | You can pay the tuition in three installments.
+brochure | 宣传册、小册子 (a small magazine with pictures and info) | Pick up a free travel brochure at the counter.
+catalogue | 目录、产品手册 (a complete list of items; 美式 catalog) | You can browse the library catalogue online.
+pamphlet | 小册子、传单 (a thin book giving information) | The clinic handed out a pamphlet on healthy eating.
+questionnaire | 调查问卷 (a set of written questions for a survey; 注意双 n) | Please fill in this short feedback questionnaire.
+luggage | 行李 (bags and suitcases for travelling; 不可数，注意双 g) | You can leave your luggage at the front desk.
+suitcase | 手提箱、行李箱 (a large case for carrying clothes) | He packed his winter coat into the suitcase.
+passport | 护照 (an official document for international travel) | Don't forget to bring your passport to the airport.
+customs | 海关 (the place where bags are checked at a border) | It took half an hour to get through customs.
+itinerary | 行程表、旅行路线 (a detailed plan of a journey) | The guide sent us the full itinerary by email.
+excursion | 短途旅行、远足 (a short trip for pleasure) | The hotel organizes a day excursion to the island.
+ferry | 渡轮 (a boat that carries people and cars across water) | We took the morning ferry across the harbour.
+coach | ① 长途大巴 (a comfortable bus for long journeys) | The group travelled to London by coach. | ② 教练 (a sports trainer) | The tennis coach gave her some useful tips.
+shuttle | 班车、摆渡车 (a bus or train running regularly between two places) | A free shuttle bus runs to the airport every hour.
+helmet | 头盔 (a hard hat worn to protect the head) | Cyclists are strongly advised to wear a helmet.
+gloves | 手套 (coverings for the hands; 常考复数) | Bring warm gloves for the winter hike.
+boots | 靴子 (strong shoes covering the ankle; 常考复数) | Sturdy walking boots are required for this trail.
+tent | 帐篷 (a portable shelter used for camping) | We put up our tent near the lake.
+compass | 指南针、罗盘 (an instrument for finding direction; 注意双 s) | Take a map and a compass when hiking in the hills.
+binoculars | 双筒望远镜 (a tool for viewing distant objects; 恒为复数) | Bring binoculars if you want to watch the birds.
+torch | 手电筒 (a small handheld electric light; 英式) | Pack a torch in case it gets dark early.
+rucksack | 背包、双肩包 (a large bag carried on the back; 英式) | Put your water bottle and snacks in your rucksack.
+umbrella | 雨伞 (a folding cover for rain; 注意双 l) | Take an umbrella because it might rain later.
+sunscreen | 防晒霜 (a cream that protects skin from the sun) | Don't forget to apply sunscreen at the beach.
+library | 图书馆 (a building containing collections of books) | The city library is closed on public holidays.
+seminar | 研讨会、讨论课 (a small university class for discussion) | Attendance at the weekly seminar is compulsory.
+lecture | 讲座、大课 (a formal talk to a group of students) | The history lecture starts at ten in Hall B.
+assignment | 作业、任务 (a piece of work given to students) | I have to finish a 2,000-word assignment tonight.
+dissertation | 学位论文 (a long academic essay for a degree; 注意双 s) | She is writing her dissertation on urban transport.
+syllabus | 教学大纲 (the outline of topics in a course; 注意双 l) | The reading list is at the back of the syllabus.
+scholarship | 奖学金 (money given to help pay for education) | He won a full scholarship to study abroad.
+enrolment | 注册、入学登记 (the act of officially joining a course; 美式 enrollment) | Online enrolment closes at the end of this week.
+pharmacy | 药房、药店 (a shop where medicines are sold) | There is a 24-hour pharmacy near the station.
+clinic | 诊所 (a place where people receive medical treatment) | She visited the campus dental clinic this morning.
+medicine | 药、医学 (a substance used to treat illness) | Take this medicine twice a day after meals.
+prescription | 处方、药方 (a doctor's written order for medicine) | You need a prescription to buy these tablets.
+ambulance | 救护车 (a vehicle that takes sick people to hospital) | Someone called an ambulance after the accident.
+stomach | 胃、肚子 (the organ where food is digested; 注意 ch 读 /k/) | He went home early with a bad stomach ache.
+shoulder | 肩膀 (the joint between the neck and upper arm) | She injured her right shoulder while swimming.
+ankle | 脚踝 (the joint connecting the foot and leg) | He twisted his ankle during the football match.
+muscle | 肌肉 (body tissue that helps you move; 注意 c 不发音) | Stretching helps prevent sore muscles after running.
+architect | 建筑师 (a person who designs buildings) | A famous local architect designed the new museum.
+plumber | 水管工 (a person who repairs water pipes; 注意 b 不发音) | We had to call a plumber to fix the leaking sink.
+electrician | 电工 (a person who installs and repairs electrical wiring) | An electrician came to check the kitchen lights.
+accountant | 会计师 (a person whose job is to keep financial records; 注意双 c) | She works as an accountant for a large firm.
+receptionist | 接待员、前台 (a person who welcomes visitors at a desk) | Ask the receptionist for the Wi-Fi password.
+volunteer | 志愿者 (a person who works without pay) | The festival needs more volunteers to guide visitors.
+colleague | 同事 (a person you work with; 注意双 l 和 gue) | I'm having lunch with a colleague from my office.
+supervisor | 导师、主管 (a person who oversees your work or study) | Check the research topic with your supervisor first.
+guitar | 吉他 (a stringed musical instrument) | He teaches acoustic guitar on Saturday mornings.
+violin | 小提琴 (a four-stringed instrument played with a bow) | She has played the violin since she was six.
+stadium | 体育场 (a large sports arena with rows of seats) | The concert will be held at the national stadium.
+theatre | 剧院、阶梯教室 (a building for plays or lectures; 美式 theater) | The talk is in Lecture Theatre Three.
+souvenir | 纪念品 (something kept as a reminder of a place) | We bought a few local souvenirs at the gift shop.
+battery | 电池 (a device that supplies electrical power; 注意双 t) | Make sure you bring spare batteries for the camera.
+carpark | 停车场 (an area for parking cars; 也可写作 car park) | Free parking is available in the underground carpark.

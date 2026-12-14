@@ -1,0 +1,124 @@
+# Day P4-07 (day7) 每日答案词表 — 释义+例句版
+# 格式:英文 <|> 释义①(中文 + 英文释义) <|> 例句① <|> 释义② <|> 例句② …
+
+helicopter | 直升机 (an aircraft with large rotating blades) | A helicopter flew over the mountains to rescue the climbers.
+satellite | 卫星 (a device sent into space to move around the earth) | The satellite sends weather data back to the ground station.
+diploma | 文凭、毕业证书 (an official document proving you finished a course) | She received her diploma after three years of study.
+conservation | 保护、保存 (the protection of nature or old things) | The charity works on wildlife conservation in Africa.
+refund | ① 退款 (money paid back to you) | The shop gave me a full refund for the broken chair. | ② 退还、退款 (to pay money back to someone) | They refunded my ticket when I cancelled the trip.
+rebound | ① 反弹 (to bounce back after hitting something) | The ball rebounded off the wall. | ② 回升、恢复 (to rise again after a fall) | Sales rebounded strongly in the second half of the year.
+deposit | ① 押金、定金 (money paid as security) | We paid a deposit on the flat. | ② 存款 (money kept in a bank account) | She made a large deposit into her savings account. | ③ 沉积物 (a layer of material left by water or wind) | The river left a thick deposit of mud.
+dome | 穹顶、圆顶 (a rounded roof) | The cathedral has a huge glass dome.
+sufficient | 足够的、充分的 (as much as is needed) | The evidence was not sufficient to prove his guilt.
+stimulation | 刺激、激励 (the act of encouraging activity) | Children need mental stimulation to learn new skills.
+corresponding | 相应的、对应的 (matching something else) | The price rises were in line with corresponding changes in cost.
+relevant | 相关的、切题的 (connected with the subject) | Please include only relevant information in your report.
+vertical | 垂直的、竖直的 (going straight up and down) | The climbers made a vertical ascent of the cliff.
+thorough | 彻底的、仔细的 (complete and careful) | The police made a thorough search of the building.
+inherent | 内在的、固有的 (existing as a natural part of something) | There are inherent risks in any outdoor activity.
+provision | ① 提供、供应 (the act of supplying something) | The provision of clean water is a basic need. | ② 条款、规定 (a condition in a law or contract) | Under the provisions of the contract, you must give one month's notice.
+orientate | ① 确定方向、使自己熟悉环境 (to find your position or get used to a place) | It takes time to orientate yourself in a new city. | ② 以…为重点 (to direct something towards a purpose) | The course is orientated towards practical skills.
+circular | ① 圆形的 (shaped like a circle) | The table was small and circular. | ② 循环的、环形的 (moving around in a circle) | The circular route takes you right around the lake.
+starve | ① 挨饿、饿死 (to suffer or die from lack of food) | Millions of people starved during the war. | ② 渴望、极需 (to need something very much) | She was starving for news from home.
+texture | 质地、纹理 (how a surface or material feels) | The fabric has a soft, smooth texture.
+temple | ① 寺庙、庙宇 (a building used for worship) | We visited an ancient temple on the hill. | ② 太阳穴 (the flat area at the side of the head) | He pressed his fingers against his temple.
+dam | 水坝、堤坝 (a wall built to hold back water) | The dam provides water and electricity for the region.
+pirate | ① 海盗 (a person who attacks ships at sea) | The pirates attacked the ship near the coast. | ② 盗版、非法复制 (to copy and sell something illegally) | The film was pirated and shared online within days.
+pretender | 冒充者、觊觎者 (someone who falsely claims a title) | He was a pretender to the throne.
+cabin | ① 小屋、木屋 (a small simple house) | We stayed in a wooden cabin by the lake. | ② 客舱、船舱 (a room on a plane or ship) | Passengers must stay in the cabin during take-off.
+cabinet | ① 橱柜、储物柜 (a piece of furniture with shelves or drawers) | The cups are kept in the kitchen cabinet. | ② 内阁 (the senior ministers of a government) | The cabinet met to discuss the new budget.
+powder | 粉末 (very fine dry particles) | The recipe calls for a spoon of milk powder.
+proposal | 提议、提案 (a plan or suggestion put forward) | The committee rejected the proposal for a new road.
+fridge | 冰箱 (a refrigerator) | Put the milk in the fridge before it goes off.
+perfume | ① 香水 (a liquid with a pleasant smell) | She wore a light floral perfume. | ② 香味、香气 (a pleasant smell) | The perfume of the roses filled the garden.
+immune | ① 免疫的 (protected from a disease) | Vaccination makes you immune to the virus. | ② 不受影响的 (not affected by something) | No one is immune to criticism.
+obstacle | 障碍、阻碍 (something that blocks progress) | Lack of money is the main obstacle to the project.
+tenant | 房客、租户 (a person who rents a property) | The tenant pays rent at the start of each month.
+fragmented | 碎片化的、支离破碎的 (broken into separate pieces) | The country is fragmented into many small states.
+certificate | 证书、证明 (an official document that proves something) | You need a birth certificate to apply for a passport.
+towel | 毛巾、浴巾 (a cloth used for drying yourself) | She dried her hands on a clean towel.
+locker | 储物柜、寄物柜 (a small cupboard that can be locked) | He left his bag in a locker at the gym.
+shore | 海岸、岸 (the land along the edge of the sea or a lake) | We walked along the shore at sunset.
+octopuses | 章鱼（octopus 的复数）(plural of octopus) | Octopuses can change colour to hide from danger.
+initiative | ① 主动性、进取心 (the ability to act without being told) | She showed great initiative in solving the problem. | ② 倡议、新方案 (a new plan to solve a problem) | The government launched an initiative to cut plastic waste.
+predictors | 预测指标、预测因素 (things that indicate a future result) | Early reading skills are strong predictors of later success.
+scientists | 科学家（复数）(plural of scientist) | Scientists have found a new way to store energy.
+science | 科学 (the study of the natural world) | She studied science at university.
+erect | ① 竖立、建立 (to build or set something up) | A monument was erected in the town square. | ② 直立的 (standing straight up) | The animal stood erect on its back legs.
+occupation | ① 职业、工作 (a job or profession) | Please state your name and occupation on the form. | ② 占领、侵占 (the control of a place by force) | The city was under enemy occupation for years.
+leaflet | 传单、小册子 (a printed sheet giving information) | They handed out leaflets about the new library.
+after-school | 课后的、放学后的 (happening after school) | My son joins an after-school football club.
+mail | ① 邮件、邮政 (letters and parcels sent by post) | The mail arrives before nine every morning. | ② 邮寄 (to send something by post) | I will mail the documents to you tomorrow.
+conscious | ① 意识到的 (aware of something) | She was conscious of the danger ahead. | ② 清醒的 (awake and able to think) | The patient was conscious after the operation.
+obligation | 义务、责任 (a duty that you must do) | Parents have an obligation to care for their children.
+heritage | 遗产、传统 (history and culture passed down over time) | The old town is part of our national heritage.
+evaporation | 蒸发 (the process of a liquid changing into gas) | High temperatures speed up the evaporation of water.
+decoration | 装饰、装饰品 (something that makes a place look attractive) | The room was simple, with little decoration.
+mineral | 矿物质、矿物 (a natural solid substance found in the earth) | This drink is rich in vitamins and minerals.
+brick | 砖、砖块 (a hard block used for building) | The house is built of red brick.
+election | 选举 (the process of choosing someone by voting) | The election will be held in May.
+entertainment | 娱乐、娱乐活动 (things that amuse or interest people) | The hotel offers live entertainment every evening.
+flavor | 味道、风味 (the taste of a food or drink) | This tea has a strong lemon flavor.
+kidney | 肾脏 (one of the organs that clean the blood) | He is waiting for a kidney transplant.
+machinery | 机器、机械 (machines as a group) | The factory bought new machinery last year.
+timber | 木材、木料 (wood used for building) | The old house was built with local timber.
+starvation | 饥饿、饿死 (suffering or death from lack of food) | Failure to store food led to starvation that winter.
+petrol | 汽油 (fuel for cars) | Petrol prices went up again this week.
+rubber | 橡胶 (a material that stretches easily) | The tyres are made of hard rubber.
+inscription | 铭文、题词 (words carved or written on a surface) | The inscription on the stone was hard to read.
+garage | ① 车库 (a building where a car is kept) | He parked the car in the garage. | ② 汽车修理厂 (a place where cars are repaired) | The car is at the garage for repairs.
+pottery | 陶器 (objects made from clay and baked) | The museum displays pottery from ancient times.
+cheque | 支票 (a written order to pay money from a bank) | She paid for the furniture by cheque.
+moderate | ① 适度的、中等的 (not extreme in amount or degree) | Moderate exercise is good for your heart. | ② 缓和、使减轻 (to become or make less strong) | The wind moderated by the afternoon.
+magazine | 杂志 (a thin book published regularly) | She writes for a travel magazine.
+mediate | 调解、斡旋 (to help two sides reach an agreement) | The UN tried to mediate between the two sides.
+synthesized | 合成的、人工合成的 (made by combining parts) | The medicine uses a synthesized version of the chemical.
+cotton | 棉花、棉布 (a soft white fibre from a plant) | The shirt is made of pure cotton.
+intermediate | 中级的、中间的 (between two levels or stages) | She is in an intermediate English class.
+concrete | ① 混凝土 (a hard material used for building) | The bridge is made of steel and concrete. | ② 具体的 (based on facts, not general) | We need concrete examples, not vague ideas.
+fertilizer | 肥料 (a substance added to soil to help plants grow) | Organic fertilizer improves the quality of the soil.
+scratch | ① 划痕、擦伤 (a mark or small cut on a surface) | There is a long scratch on the car door. | ② 抓、挠 (to rub or cut with something sharp) | The cat scratched my arm.
+invent | 发明、创造 (to create something that did not exist) | The company invented a new way to save energy.
+fountain | 喷泉 (a structure that sends water into the air) | The fountain in the square runs every evening.
+lounge | ① 休息室、客厅 (a room where you can relax) | Guests can wait in the lounge. | ② 懒洋洋地躺 (to sit or lie in a relaxed way) | She lounged by the pool all afternoon.
+whistle | ① 哨子、口哨声 (a small tool or a high sound) | The referee blew his whistle to end the game. | ② 吹口哨 (to make a high sound by blowing) | He whistled a tune as he walked.
+attitude | 态度、看法 (the way you think or feel about something) | A positive attitude helps you deal with stress.
+altitude | 海拔、高度 (height above sea level) | The plane is flying at an altitude of 9,000 metres.
+avenue | ① 大街、林荫道 (a wide street) | The hotel is on a quiet avenue near the park. | ② 途径、渠道 (a way of achieving something) | Education is the best avenue to a better life.
+caravan | ① 房车、旅居车 (a vehicle that you can live in) | We hired a caravan for our holiday. | ② 商队 (a group of people and animals travelling together) | A caravan of camels crossed the desert.
+volume | ① 音量 (how loud a sound is) | Please turn down the volume of the TV. | ② 体积、容量 (the amount of space something fills) | The volume of the tank is 50 litres. | ③ 卷、册 (a book that is part of a series) | The first volume of the report is out.
+grocery | 食品杂货店、食品杂货 (a shop or goods for everyday needs) | I stopped at the grocery store for bread and milk.
+digestive | 消化的 (relating to the digestion of food) | Ginger tea is good for your digestive system.
+massage | 按摩、推拿 (rubbing the body to relax the muscles) | A back massage helped relax her tired muscles.
+trouser | 裤子的（常用复数 trousers）(relating to trousers) | He bought a new trouser suit for the interview.
+instinct | 本能、直觉 (a natural feeling or way of behaving) | Birds build nests by instinct.
+mould | ① 模具、模型 (a hollow shape used to make things) | The gift was made in a heart-shaped mould. | ② 霉、霉菌 (a soft green or black growth) | Damp rooms quickly grow mould.
+priority | 优先事项、优先权 (something that comes before others) | Safety is our top priority.
+moisture | 水分、湿气 (small amounts of water in something) | The cream keeps moisture in the skin.
+donate | 捐赠、捐献 (to give money or goods to help others) | She donates blood every three months.
+elastic | ① 有弹性的 (able to stretch and return to its shape) | The waistband is elastic and very comfortable. | ② 灵活的、可变的 (able to change to suit different needs) | The plan is elastic enough to fit different needs.
+irrigation | 灌溉 (the supply of water to land for farming) | Irrigation allows farmers to grow crops in dry areas.
+irritant | 刺激物、刺激因素 (something that annoys or irritates) | The smoke is a serious irritant to the eyes.
+saliva | 唾液、口水 (the liquid in your mouth) | Saliva helps break down food as you chew.
+diversity | 多样性、差异 (a range of different things or people) | The area is famous for its rich plant diversity.
+ash | 灰、灰烬 (the grey powder left after burning) | The volcano covered the town in ash.
+association | ① 联系、关联 (a connection between things) | There is a clear association between smoking and cancer. | ② 协会、社团 (an organised group of people) | She is a member of the writers' association.
+circulation | ① 血液循环 (the movement of blood around the body) | Exercise improves your circulation. | ② 发行量、流通 (the number of copies sold or the movement of something) | The magazine has a circulation of 50,000.
+nitrogen | 氮、氮气 (a gas that forms most of the air) | Plants need nitrogen from the soil to grow.
+antibiotics | 抗生素 (medicines that kill bacteria) | The doctor gave him a course of antibiotics.
+hibernate | 冬眠 (to sleep through the winter) | Bears hibernate in caves during the cold months.
+durable | 耐用的、持久的 (lasting a long time) | These boots are durable enough for long walks.
+definite | 明确的、确定的 (clear and certain) | There is no definite answer yet.
+carbon | 碳 (a chemical element found in all living things) | Trees store carbon and help slow climate change.
+convention | ① 惯例、习俗 (a usual way of doing things) | It is a convention to shake hands when you meet. | ② 大会、会议 (a large meeting of people) | The party will hold its annual convention in June.
+monument | 纪念碑、纪念物 (a building or statue honouring a person or event) | A monument to the soldiers stands in the square.
+morality | 道德、道德观 (ideas about right and wrong behaviour) | The story raises questions about morality.
+immigration | 移民、移民入境 (the process of coming to live in another country) | Immigration has changed the culture of the city.
+damp | 潮湿的 (slightly wet) | The walls of the old house felt damp.
+acid | ① 酸、酸液 (a chemical substance that can burn things) | Lemon juice contains a mild acid. | ② 酸性的 (containing acid) | Acid rain damages forests and lakes.
+pest | 害虫、有害动物 (an insect or animal that harms crops) | Farmers use nets to keep pests away.
+audience | 观众、听众 (the people who watch or listen) | The audience clapped loudly at the end.
+strategy | 策略、战略 (a plan for achieving a goal) | The company needs a new marketing strategy.
+definition | 定义、释义 (an explanation of the meaning of a word) | The dictionary definition is not very helpful.
+fungus | 真菌 (a living thing that feeds on dead matter) | The fungus grows on damp wood.
+equator | 赤道 (an imaginary line around the middle of the earth) | The sun is directly overhead at the equator.

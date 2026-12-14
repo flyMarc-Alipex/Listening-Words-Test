@@ -12,6 +12,7 @@ WordCard — 悬浮单词助记卡 (tkinter, 离线, 跨平台)
     每行一条:英文单词 <Tab> 或 <|> 或 <两个空格> 释义(多义词为 释义①|例句①|释义②|例句②…)。
 
 快捷键: 空格=翻面  ←=上一个  →=下一个  R=随机  S=记正确(只读模式)
+读写模式每切到一个新词自动播放读音,「播放」按钮可手动重播;点击卡片或按空格仍翻面。
 底部分段控制器切换「读写 / 听写」:听写模式播放语音、输入拼写,拼对记正确、拼错/超时记错误。
 """
 import os
@@ -26,7 +27,10 @@ from pathlib import Path
 import tkinter as tk
 import tkinter.ttk as ttk
 
-APP_DIR = Path(__file__).resolve().parent
+if getattr(sys, "frozen", False):
+    APP_DIR = Path(sys.executable).resolve().parent
+else:
+    APP_DIR = Path(__file__).resolve().parent
 WORDS_DIR = APP_DIR / "wordlists"   # 词表文件
 DATA_DIR = APP_DIR / "data"         # 已会记录/统计/上次词表 等运行数据
 WORDS_DIR.mkdir(parents=True, exist_ok=True)
@@ -239,6 +243,7 @@ class WordCard:
         self.audio_proc = None  # 当前正在播放的 say 进程
         self._audio_seq = 0     # 语音代次,丢弃过期语音的回调
         self._dict_word = None  # 当前正在听写的单词(避免同一词重复播放)
+        self._read_word = None  # 读写模式当前已播过音的单词(避免翻面/重绘时重复播放)
         self.auto_id = None     # 拼对后自动跳转定时器
         self.side = None        # 右侧释义侧边栏
         self.side_word = None
@@ -281,6 +286,7 @@ class WordCard:
         self._stop_audio()
         self._hide_side()
         self._dict_word = None
+        self._read_word = None
         self.word_file = self.lists[self.list_index]
         self.learned_file = learned_path_for(self.word_file)
         self.stat_file = stats_path_for(self.word_file)
@@ -335,6 +341,7 @@ class WordCard:
                               highlightthickness=1, highlightbackground=LINE)
         self.entry.pack(fill="x", padx=14, ipady=4)
         self.entry.bind("<Return>", lambda e: self._on_enter() or "break")
+        self.entry.bind("<space>", lambda e: self.toggle_pause() or "break")
         self.timer_lbl = tk.Label(self.dict_box, text="", font=("Helvetica", 10),
                                   bg=CARD, fg=ACCENT)
         self.timer_lbl.pack(pady=(6, 2))
@@ -347,7 +354,7 @@ class WordCard:
 
         btns = tk.Frame(self.root, bg=BG)
         btns.pack(pady=(0, 8))
-        for text, cmd in [("上一个", self.prev), ("翻面", self.flip),
+        for text, cmd in [("上一个", self.prev), ("播放", self.play_current),
                           ("随机", self.random_word), ("下一个", self.next_w),
                           ("已会", self.learn), ("不会", self.forget)]:
             self._make_button(btns, text, cmd)
@@ -467,7 +474,7 @@ class WordCard:
         self.root.bind_all("<Button-3>", self._menu_popup)
         self.root.bind_all("<Button-2>", self._menu_popup)
         # 用根窗口绑定而非 bind_all;听写模式下快捷键无效,全权交给输入框打字
-        self.root.bind("<space>", lambda e: self.flip() if self.mode != "dict" else None)
+        self.root.bind("<space>", lambda e: (self.toggle_pause() if self.mode == "dict" else self.flip()))
         self.root.bind("<Right>", lambda e: self.next_w() if self.mode != "dict" else None)
         self.root.bind("<Left>", lambda e: self.prev() if self.mode != "dict" else None)
         self.root.bind("r", lambda e: self.random_word() if self.mode != "dict" else None)
@@ -483,6 +490,7 @@ class WordCard:
         total = len(self.words)
         if not self.active:
             self._hide_side()
+            self._read_word = None
             self.example_lbl.config(text="")
             if self.mode == "dict":
                 self.entry.delete(0, "end")
@@ -508,6 +516,9 @@ class WordCard:
         else:
             self.meaning_lbl.config(text="— 点击卡片或按空格翻面 —", fg=SUB)
             self.example_lbl.config(text="")
+        if self._read_word != w:  # 切换到新词自动播一次;翻面/重绘不重复播
+            self._read_word = w
+            self._play_audio(w)
         st = self.stat.get(w)
         extra = f"   对{st[0]} 错{st[1]}" if st else ""
         self.status_lbl.config(
@@ -519,6 +530,17 @@ class WordCard:
         if self.active:
             self.flipped = not self.flipped
             self.show()
+
+    def play_current(self):
+        """「播放」按钮:再读一遍当前单词。读写模式直接播;听写模式等价「重复」(重播并重新计时)。"""
+        if self.mode == "dict":
+            self.repeat_dict()
+            return
+        if not self.active:
+            return
+        w = self.current_word()[0]
+        self._read_word = w
+        self._play_audio(w)
 
     def next_w(self):
         if not self.active:
@@ -602,6 +624,7 @@ class WordCard:
             self.meaning_lbl.pack(pady=(0, 4))
             self.example_lbl.pack(pady=(0, 14))
             self.paused = False
+            self._read_word = None  # 回到读写模式时重新播一次当前词
             if self.mode_control is not None:
                 self._mode_draw(0)
         self.show()
@@ -651,22 +674,49 @@ class WordCard:
                     syn = subprocess.Popen(["say", "-o", str(out), "-r", "160", word],
                                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
                     syn.wait()
+                    try:
+                        file_ok = (syn.returncode == 0 and out.exists()
+                                   and out.stat().st_size > 500)
+                    except Exception:
+                        file_ok = False
                     if self._audio_seq != seq:
-                        try:
-                            out.unlink(missing_ok=True)
-                        except Exception:
-                            pass
+                        self._remove_file(out)
                         return
-                    proc = subprocess.Popen(["afplay", str(out)],
-                                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+                    if file_ok:
+                        proc = subprocess.Popen(["afplay", str(out)],
+                                                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+                        self.audio_proc = proc
+                        proc.wait()
+                        ok_play = (self.audio_proc is proc and proc.returncode == 0)
+                        if self.audio_proc is proc:
+                            self.audio_proc = None
+                        if not ok_play:
+                            self._say_direct(word)   # afplay 播放失败兜底
+                    else:
+                        self._say_direct(word)       # 合成文件异常兜底
+                    self._remove_file(out)
+                elif os.name == "nt":
+                    time.sleep(0.08)
+                    if self._audio_seq != seq:
+                        return
+                    clean_word = word.replace("\r", " ").replace("\n", " ").replace("'", "''")
+                    ps_script = (
+                        "Add-Type -AssemblyName System.Speech; "
+                        "$s = New-Object System.Speech.Synthesis.SpeechSynthesizer; "
+                        "$s.Rate = -1; "
+                        f"$s.Speak('{clean_word}')"
+                    )
+                    creationflags = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+                    proc = subprocess.Popen(
+                        ["powershell", "-NoProfile", "-Command", ps_script],
+                        stdout=subprocess.DEVNULL,
+                        stderr=subprocess.DEVNULL,
+                        creationflags=creationflags,
+                    )
                     self.audio_proc = proc
                     proc.wait()
                     if self.audio_proc is proc:
                         self.audio_proc = None
-                    try:
-                        out.unlink(missing_ok=True)
-                    except Exception:
-                        pass
                 else:
                     time.sleep(0.2)
             except Exception:
@@ -678,6 +728,24 @@ class WordCard:
                     pass
 
         threading.Thread(target=run, daemon=True).start()
+
+    def _say_direct(self, word):
+        """直接用 say 播放兜底(不用临时文件)。"""
+        try:
+            proc = subprocess.Popen(["say", "-r", "160", word],
+                                    stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            self.audio_proc = proc
+            proc.wait()
+            if self.audio_proc is proc:
+                self.audio_proc = None
+        except Exception:
+            pass
+
+    def _remove_file(self, path):
+        try:
+            path.unlink(missing_ok=True)
+        except Exception:
+            pass
 
     def _stop_audio(self):
         if self.audio_proc is not None:
@@ -802,7 +870,7 @@ class WordCard:
             panel.deiconify()
             panel.lift()
             try:
-                panel.attributes("-topmost", True)
+                panel.attributes("-topmost", self._topmost)
             except tk.TclError:
                 pass
         except tk.TclError:
@@ -854,14 +922,25 @@ class WordCard:
 
     # ---------- 窗口控制 ----------
     def toggle_top(self):
-        """切换 普通窗口 / 始终置顶;同步菜单勾选与右上角钉子状态。"""
+        """切换 普通窗口 / 始终置顶;同步控制主窗口与听写释义副窗口,并更新菜单与钉子状态。"""
         self._topmost = not self._topmost
         try:
             self.root.attributes("-topmost", self._topmost)
         except tk.TclError:
             pass
+        self._sync_side_topmost()
         self.top_var.set(self._topmost)
         self._draw_pin()
+
+    def _sync_side_topmost(self):
+        """让听写模式的「释义」副窗口跟随主窗口的置顶状态。"""
+        if getattr(self, "side", None) is None:
+            return
+        try:
+            if self.side.winfo_exists():
+                self.side.attributes("-topmost", self._topmost)
+        except tk.TclError:
+            pass
 
     def _make_pin_button(self):
         """右上角正方形「图钉」小按键:点击切换 普通窗口/始终置顶。

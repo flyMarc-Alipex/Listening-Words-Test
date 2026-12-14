@@ -1,0 +1,105 @@
+# Day P4-04 (day4) 每日答案词表 — 释义+例句版
+# 格式:英文 <|> 释义①(中文 + 英文释义) <|> 例句① <|> 释义② <|> 例句② …
+
+retail | 零售 (selling goods to customers) | The shop sells clothes at retail prices.
+salary | 薪水 (regular pay for work) | She earns a good salary as a nurse.
+season | 季节 (a part of the year) | Autumn is the best season for hiking.
+seasonal | 季节性的 (happening in one season) | Seasonal fruits are cheaper and fresher.
+shower | ① 淋浴 (washing under a spray of water) | I take a shower every morning. | ② 阵雨 (a short rain) | A sudden shower caught us on the way home.
+Spanish | 西班牙的、西班牙语 (relating to Spain; the Spanish language) | She speaks fluent Spanish.
+sports | 运动、体育 (athletic activities) | Sports help students build team spirit.
+talent | 天赋、才能 (natural ability) | She has a talent for painting.
+teamwork | 团队合作 (working well together) | Good teamwork makes the project faster.
+tourist | 游客 (a person travelling for pleasure) | The town is busy with tourists in summer.
+travel | ① 旅行 (travelling) | We plan to travel around Europe in July. | ② 行程、行进 (moving from place to place) | The train travels at 200 kilometres an hour.
+trouser | 裤子 (pants; usually used as "trousers") | She bought a new pair of trousers.
+tutorial | ① 辅导课 (a small teaching session) | Students attend a weekly tutorial with their tutor. | ② 教程 (an instruction guide) | The software comes with an online tutorial.
+uncomfortable | 不舒服的 (causing discomfort) | The chairs are hard and uncomfortable.
+uniform | ① 制服 (special clothing worn by a group) | The students wear a dark blue uniform. | ② 一致的 (the same for everyone) | The boxes are of uniform size.
+waterfall | 瀑布 (water falling over rocks) | A famous waterfall lies at the end of the valley.
+weekend | 周末 (Saturday and Sunday) | We usually go fishing on the weekend.
+wheelchair | 轮椅 (a chair for people who cannot walk) | The entrance has a ramp for wheelchairs.
+whistle | ① 哨子 (a device that makes a sound) | The referee blew his whistle to stop the game. | ② 口哨 (a whistling sound) | She gave a whistle to call the dog.
+workshop | ① 工作坊、研修班 (a training session) | The workshop teaches basic first aid skills. | ② 车间 (a workplace) | The mechanic works in a small workshop.
+shopping | 购物 (buying things) | Shopping for clothes takes too long.
+program | ① 节目 (a TV or radio show) | The gardening program is on every Sunday. | ② 计划、方案 (a plan or course) | The training program lasts six weeks.
+license | 许可证、执照 (an official permit) | You must carry your driving license with you.
+artist | 艺术家 (a person who creates art) | The artist paints colourful landscapes.
+fertilizer | 肥料 (a substance that makes crops grow) | The farm uses natural fertilizer for the rice fields.
+message | 消息、留言 (a short communication) | Please leave a message after the beep.
+machine | 机器 (a device that does work) | The washing machine broke down yesterday.
+vegetarian | 素食者 (a person who eats no meat) | My sister is a vegetarian and loves salads.
+teenager | 青少年 (a person aged 13 to 19) | The book is popular with teenagers.
+accept | 接受 (take something offered) | She accepted the job offer without hesitation.
+accurate | 准确的 (exact, correct) | The weather forecast was accurate this time.
+advertise | 做广告 (promote a product) | The company advertises its goods online.
+agency | 代理机构 (a business providing services) | She booked the tour through a travel agency.
+attacked | ① 受攻击、被袭击 (attacked by someone) | The village was attacked by wild dogs last night. | ② 被抨击 (criticized) | The government's plan was attacked by the press.
+attitude | 态度 (a way of thinking and feeling) | A positive attitude helps you overcome difficulties.
+Australian | 澳大利亚的 (relating to Australia) | The Australian team won the final match.
+avenue | ① 大街 (a wide street) | Fifth Avenue is famous for its shops. | ② 途径 (a way of achieving something) | Education is an avenue to a better life.
+booklet | 小册子 (a small book) | The airport gives out a booklet of local information.
+breathing | 呼吸 (the action of breathing) | Deep breathing helps calm you down.
+buffet | 自助餐 (a self-service meal) | The hotel serves a buffet breakfast.
+businessplan | 商业计划 (a plan for a business) | The bank loans money when they see a strong business plan.
+category | 类别、种类 (a group of similar things) | The products are divided into five categories.
+century | 世纪 (a period of 100 years) | The building dates back to the 19th century.
+chicken | ① 鸡 (a farm bird) | The farmer keeps chickens in the yard. | ② 鸡肉 (its meat) | We had fried chicken for dinner.
+clothing | 服装、衣服 (garments in general) | The store sells clothing for all ages.
+coconut | 椰子 (a tropical fruit) | The island is covered with coconut trees.
+common | ① 常见的 (happening often) | A cold is the most common illness in winter. | ② 共同的 (shared) | The two languages share a common origin.
+digestive | 消化的 (relating to digestion) | The digestive system breaks down the food we eat.
+dinner | 晚餐 (the evening meal) | We usually have dinner at seven.
+dismiss | ① 解雇 (fire someone) | The manager dismissed the worker for lateness. | ② 不予理会 (reject an idea) | The committee dismissed the plan as too costly.
+emperor | 皇帝 (a ruler of an empire) | The emperor ordered the palace to be rebuilt.
+Europe | 欧洲 (the continent) | Rail travel is cheap across Europe.
+external | 外部的 (on the outside) | The external walls of the house need painting.
+fountain | 喷泉 (a structure that sprays water) | Children play beside the fountain in the square.
+fridge | 冰箱 (a refrigerator) | Put the milk back in the fridge.
+gallery | ① 美术馆、画廊 (an art museum) | The new gallery shows modern paintings. | ② 走廊 (a covered passage) | We walked along the gallery above the hall.
+gardening | 园艺 (growing plants) | Gardening keeps my grandfather active.
+Germany | 德国 (a country in Europe) | He studied engineering in Germany.
+glasses | ① 眼镜 (eyeglasses) | He wears glasses when driving. | ② 玻璃杯(复数) (drinking glasses) | The waiter filled our glasses with orange juice.
+grocery | ① 食品杂货 (food and household items) | The van delivers groceries every Monday. | ② 杂货店 (a small food shop) | The grocery stays open until ten.
+headache | 头痛 (pain in the head) | Too much screen time gives me a headache.
+healthier | 更健康的 (more healthy) | A balanced diet keeps you healthier.
+island | 岛 (land surrounded by water) | The ferry takes tourists to the island daily.
+larger | 更大的 (bigger) | The larger room has better light.
+lifestyle | 生活方式 (a way of living) | A busy lifestyle leaves little time for exercise.
+locker | 储物柜 (a small lockable cupboard) | He stores his books in the school locker.
+lounge | 休息室 (a relaxing room) | We waited for the flight in the departure lounge.
+massage | 按摩 (pressing and rubbing the body) | She had a massage to ease her sore neck.
+outside | ① 外面的 (in the open air) | The children are playing outside. | ② 外部 (the outside part) | The outside of the building is made of glass.
+painter | ① 画家 (an artist) | The painter showed his watercolours in a gallery. | ② 油漆工 (a person who paints walls) | The painter will finish the room today.
+personal | 个人的 (relating to one person) | She keeps her personal life private.
+photography | 摄影 (taking photographs) | His main hobby is wildlife photography.
+planning | 规划、计划 (making plans) | Good planning prevents last-minute problems.
+present | ① 礼物 (a gift) | They gave her a present for her birthday. | ② 当前的 (current) | The present situation is difficult. | ③ 出席的 (being there) | All members were present at the meeting.
+privacy | 隐私 (the state of being private) | The design adds more privacy to each room.
+Russia | 俄罗斯 (a country in Europe and Asia) | The dancer trained for years in Russia.
+seafood | 海鲜 (food from the sea) | The restaurant is famous for its fresh seafood.
+shellfish | 贝类海鲜 (sea animals with shells) | Some people are allergic to shellfish.
+smooth | ① 光滑的 (even, not rough) | The table surface is perfectly smooth. | ② 顺利的 (without difficulty) | The interview went very smoothly.
+spaces | 空间、场地 (plural of space) | The museum has large exhibition spaces.
+stressful | 紧张的、有压力的 (causing stress) | Deadlines make the job stressful.
+string | ① 线、绳子 (a thin cord) | She tied the parcel with string. | ② 一串 (a series of things) | A string of lights hung over the stage.
+theater | 剧场、剧院 (a building for plays) | We watched a play at the city theater.
+underground | ① 地下的 (below the ground) | The tube runs through underground tunnels. | ② 地铁 (the subway) | She takes the underground to work.
+waiter | 服务员、男侍者 (a male server) | The waiter brought the menu at once.
+waitress | 女服务员 (a female server) | The waitress took our order quickly.
+wealthy | 富有的 (rich) | The town grew wealthy through trade.
+writing | ① 写作 (the act of writing) | Writing a good essay takes practice. | ② 笔迹、文字 (written words) | I can't read her writing clearly.
+circle | ① 圆圈 (a round shape) | Draw a circle around the correct answer. | ② 圈子 (a group of people) | She has a wide circle of friends.
+primary | ① 主要的 (most important) | Safety is our primary concern. | ② 初级的、小学的 (first, elementary) | The children attend the local primary school.
+microwave | ① 微波炉 (an appliance for heating food) | Heat the soup in the microwave. | ② 微波 (an electromagnetic wave) | Microwaves cook food by heating water inside it.
+lifting | 举起、抬升 (raising something) | Weight lifting builds strong muscles.
+indoor | 室内的 (inside a building) | The school has a large indoor sports hall.
+diving | 潜水、跳水 (going under water) | Diving near the reef is a great experience.
+dancing | 跳舞 (moving to music) | Dancing is good exercise and great fun.
+caravan | ① 房车、宿营拖车 (a mobile home) | They travelled around the country in a caravan. | ② 商队 (a group of travellers) | A caravan of camels crossed the desert.
+sunlight | 阳光 (light from the sun) | Plants need sunlight to grow well.
+firework | 烟花、烟火 (an explosive device for display) | Fireworks lit up the sky on New Year's Eve.
+lighting | 照明、灯光 (a lighting system) | The restaurant uses soft lighting for a warm feel.
+invented | 发明的 (created for the first time) | The telephone was invented in 1876.
+confident | 自信的 (sure of oneself) | She felt confident before the exam.
+sample | ① 样品 (a small example) | The shop gives free samples of the new cheese. | ② 样本 (a small amount for testing) | The doctor took a blood sample.

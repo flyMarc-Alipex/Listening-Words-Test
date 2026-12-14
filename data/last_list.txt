@@ -1,1 +1,1 @@
-day1-words.txt
+p1-highfreq-words.txt

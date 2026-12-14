@@ -1,0 +1,62 @@
+name: Build Windows EXE
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PyInstaller
+        run: python -m pip install --upgrade pip pyinstaller
+
+      - name: Syntax check
+        run: python -m py_compile word_card.py
+
+      - name: Build WordCard.exe
+        run: |
+          pyinstaller --noconfirm --clean --onefile --windowed --name WordCard word_card.py
+
+      - name: Package release zip
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path release_pkg | Out-Null
+          Copy-Item dist\WordCard.exe release_pkg\WordCard.exe
+          Copy-Item -Recurse -Force wordlists release_pkg\wordlists
+          if (Test-Path data) {
+            Copy-Item -Recurse -Force data release_pkg\data
+          }
+          if (Test-Path README.md) {
+            Copy-Item -Force README.md release_pkg\README.md
+          }
+          Compress-Archive -Path release_pkg\* -DestinationPath WordCard-win11.zip -Force
+
+      - name: Upload workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: WordCard-win11
+          path: WordCard-win11.zip
+          retention-days: 30
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.${{ github.run_number }}
+          name: WordCard Win11 (v1.0.${{ github.run_number }})
+          files: WordCard-win11.zip
+          make_latest: true
+          generate_release_notes: true

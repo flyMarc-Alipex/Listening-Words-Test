@@ -1,0 +1,107 @@
+# Day P4-03 (day3) 每日答案词表 — 释义+例句版
+# 格式:英文 <|> 释义①(中文 + 英文释义) <|> 例句① <|> 释义② <|> 例句② …
+
+singing | 唱歌 (performing songs) | She loves singing in the school choir.
+sailing | 帆船运动、航行 (traveling on water by boat) | Sailing is a popular summer activity on the lake.
+language | 语言 (system of words used to communicate) | Learning a second language takes time and practice.
+painting | ① 绘画 (creating pictures with paint) | Painting is her favourite way to relax. | ② 画作 (a painted picture) | The museum has a famous painting by Van Gogh.
+bicycle | 自行车 (a two-wheeled vehicle) | He rides a bicycle to work every day.
+climbing | 攀岩、登山 (going up steep surfaces) | Climbing the mountain took the whole morning.
+cycling | 骑自行车 (riding a bicycle) | Cycling is a cheap and healthy way to travel.
+farming | 农业、农耕 (growing crops and raising animals) | Most families here depend on farming for a living.
+magazine | 杂志 (a periodical publication) | She reads a fashion magazine every month.
+newspapers | 报纸 (plural; printed news sheets) | The library keeps old newspapers from the 1990s.
+powder | 粉末 (a dry fine substance) | The milk turns into powder when dried.
+problem | 问题、难题 (something difficult to solve) | Traffic is a growing problem in the city.
+restaurant | 餐馆、餐厅 (a place serving meals) | We booked a table at the new restaurant.
+service | ① 服务 (work done for others) | The hotel offers a free airport service. | ② 维修、保养 (checking a machine) | The car needs a full service every year.
+silver | 银、银器 (a grey-white metal) | The museum displays ancient silver coins.
+website | 网站 (a page on the internet) | You can check the schedule on our website.
+wedding | 婚礼 (a marriage ceremony) | The wedding will take place next spring.
+street | 街道 (a road in a town) | There is a small bakery on our street.
+disease | 疾病 (an illness) | The disease spread quickly through the village.
+cheese | 奶酪、芝士 (a food made from milk) | The pizza is topped with melted cheese.
+chocolate | 巧克力 (a sweet food made from cocoa) | She bought a box of dark chocolate.
+cooking | 烹饪、做饭 (preparing food) | Cooking at home is cheaper than eating out.
+cotton | 棉花 (a soft white plant fibre) | The shirt is made of pure cotton.
+exercise | ① 锻炼 (physical activity) | Regular exercise keeps you healthy. | ② 练习 (a practice task) | Please finish exercise three for homework.
+feather | 羽毛 (a light covering on a bird) | A duck feather floated down from the sky.
+higher | 更高的 (at a greater level) | Prices are higher in the city centre.
+history | 历史 (past events) | She is studying the history of ancient Rome.
+keyboard | 键盘 (keys used for typing) | The piano keyboard has black and white keys.
+method | 方法、办法 (a way of doing something) | This method is the most effective for learning vocabulary.
+number | ① 数字 (a numeral) | Write the correct number in each box. | ② 号码 (a phone or room number) | I dialled the wrong number.
+office | 办公室 (a room where people work) | She shares an office with two colleagues.
+report | ① 报告 (a written account) | He wrote a report on the survey results. | ② 报道 (a news story) | The report about the flood was broadcast at noon.
+spider | 蜘蛛 (an eight-legged creature) | A spider built its web in the corner.
+studio | ① 工作室 (a work room) | The artist works in a small studio. | ② 录音室、演播室 (a recording or broadcast room) | The band recorded the song in a studio.
+village | 村庄 (a small community) | The village lies between two mountains.
+walking | 步行 (moving on foot) | Walking to school takes about ten minutes.
+morning | 早晨、上午 (the early part of the day) | The morning meeting starts at nine.
+engineer | 工程师 (a person who designs and builds) | The engineer checked the bridge for damage.
+breakfast | 早餐 (the first meal of the day) | We had bread and eggs for breakfast.
+cleaning | 打扫、清洁 (making something clean) | Cleaning the house takes most of the afternoon.
+computer | 电脑、计算机 (an electronic device) | She uses a computer for her online classes.
+damage | ① n.损害、损坏 (harm) | The storm caused serious damage to the roof. | ② v.损坏 (harm something) | The flood damaged hundreds of homes.
+dentist | 牙医 (a doctor for teeth) | I have an appointment with the dentist today.
+double | ① 双倍的 (twice as much) | The room costs double on weekends. | ② 双人的 (for two people) | We booked a double room.
+driver | 司机 (a person who drives) | The driver stopped the taxi at the station.
+holiday | 假期、假日 (a vacation) | We are going to the beach for the summer holiday.
+hunting | 打猎 (chasing and killing animals) | Hunting is forbidden in this national park.
+international | 国际的 (involving many countries) | The conference attracted international scientists.
+internet | 互联网 (the global computer network) | I found the recipe on the internet.
+kindness | 善良、好意 (being kind) | She is known for her kindness to animals.
+labour | ① 劳动 (physical work) | The building took months of hard labour. | ② 劳动力 (workers) | The factory hired cheap labour from abroad.
+marketing | 市场营销 (promoting products) | Good marketing increases sales quickly.
+middle | ① 中间、中部 (the central part) | The chair stands in the middle of the room. | ② 中等的 (medium) | She chose the middle size.
+north america | 北美 (the northern part of America) | Many birds spend winter in north america.
+outdoor | 户外的 (done outside) | The children enjoy outdoor games in summer.
+partner | ① 搭档、伙伴 (a person you work or play with) | My tennis partner is very patient. | ② 配偶 (a husband or wife) | She introduced her partner to the team.
+prison | 监狱 (a place where criminals are kept) | He spent three years in prison.
+sandwich | 三明治 (a snack with bread and filling) | I made a cheese sandwich for lunch.
+square | ① 正方形 (a shape with four equal sides) | Draw a square in the middle of the page. | ② 广场 (an open public area) | Tourists gathered in the town square.
+summer | 夏天 (the warmest season) | Summer here is hot and dry.
+tennis | 网球 (a ball-and-racket game) | They play tennis at the sports centre on weekends.
+tunnel | 隧道 (an underground passage) | The train passed through a long tunnel.
+weight | ① 重量 (how heavy something is) | The weight of the luggage is limited. | ② 体重 (body weight) | She lost weight after changing her diet.
+window | 窗户 (a glass opening in a wall) | Please open the window for some fresh air.
+winter | 冬天 (the coldest season) | Winters here are long and snowy.
+baseball | 棒球 (a ball-and-bat game) | He coaches a youth baseball team.
+spring | ① 春天 (the season) | Flowers bloom in early spring. | ② 泉水 (a natural water source) | The spring water is clean and cool. | ③ 弹簧 (a coil of metal) | The mattress has new springs.
+clothes | 衣服 (garments) | She packed warm clothes for the trip.
+synthesized | 合成的 (made artificially by combining parts) | The drug is synthesized from natural plants.
+intermediate | 中级的、中间的 (between basic and advanced) | The course is for intermediate learners.
+warning | 警告 (a message about danger) | The government issued a warning about heavy rain.
+airline | 航空公司 (a company operating flights) | The airline offers cheap flights to Europe.
+bathroom | 浴室、卫生间 (a room with a bath or shower) | The bathroom is next to the bedroom.
+campus | 校园 (the grounds of a university) | She lives in a hall on campus.
+carpet | 地毯 (a floor covering) | The office floor is covered with grey carpet.
+chemist | ① 药剂师 (a person who sells medicines) | Ask the chemist for advice about the medicine. | ② 化学家 (a chemistry scientist) | The chemist discovered the new substance.
+cheque | 支票 (a written order to pay money) | He paid the rent by cheque.
+company | ① 公司 (a business) | She works for an insurance company. | ② 同伴、陪伴 (companionship) | I enjoy the company of old friends.
+container | 容器、集装箱 (a box for holding things) | Store the sugar in an airtight container.
+crowded | 拥挤的 (full of people) | The station gets crowded during rush hour.
+danger | 危险 (a risk of harm) | The sign warns drivers of danger ahead.
+deposit | ① 存款 (money saved in a bank) | She made a deposit of two hundred pounds. | ② 押金 (money kept as security) | The hotel asks for a deposit when you book. | ③ 沉淀物 (material that settles) | River deposits make the land fertile.
+display | ① 展示、陈列 (show something) | The shop displays the new phones in the window. | ② 显示 (screen output) | The screen display shows the battery level.
+European | 欧洲的 (relating to Europe) | Some European countries use the euro.
+handle | ① 把手 (a part used to hold) | The door handle is loose. | ② 处理 (deal with) | She knows how to handle difficult customers.
+jacket | 夹克、短上衣 (an outer garment) | He wore a leather jacket over his shirt.
+leader | 领导者 (a person in charge) | The team leader divided the work fairly.
+letter | ① 信 (a written message) | I sent a letter to my grandmother. | ② 字母 (a character in the alphabet) | There are 26 letters in the English alphabet.
+measurer | 测量员、测量装置 (a person or device that measures) | The rain measurer shows five millimetres today.
+meeting | 会议 (a gathering to discuss) | The meeting starts at two in the afternoon.
+moderate | ① 适中的、中等的 (not extreme) | The climate is moderate all year round. | ② 适度的 (reasonable) | She takes moderate exercise every week.
+online | 在线的、联网的 (connected to the internet) | You can pay for the ticket online.
+orange | ① 橙子 (a fruit) | She peeled an orange for breakfast. | ② 橙色的 (the colour) | The team wears orange shirts.
+pencil | 铅笔 (a writing instrument) | She drew the plan with a pencil.
+polluted | 受污染的 (dirty, contaminated) | The river is heavily polluted by factory waste.
+potato | 土豆、马铃薯 (a vegetable) | We grow potatoes in the garden.
+pottery | 陶器 (objects made of clay) | The village is famous for its handmade pottery.
+preserved | ① 保存的、保藏的 (kept from spoiling) | The museum keeps the preserved remains of the bird. | ② 保存完好的 (kept in good condition) | The ancient building is well preserved.
+printed | 印刷的 (produced by printing) | The printed version of the report is on the table.
+printer | 打印机 (a device that prints) | The printer ran out of ink.
+protected | 受保护的 (kept safe) | The area is a protected home for rare birds.
+public | ① 公共的 (for use by everyone) | Buses are part of the public transport system. | ② 公众 (the people in general) | The museum is open to the public on Sundays.
+reflective | ① 反射的 (returning light) | Cyclists wear reflective jackets at night. | ② 深思的 (thoughtful) | He was quiet and reflective after the meeting.
+respect | ① 尊敬 (admiration) | Students should show respect for their teachers. | ② 尊重 (treat with consideration) | We must respect other people's opinions.

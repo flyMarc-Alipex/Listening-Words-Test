@@ -1,0 +1,99 @@
+# Day P4-06 (day6) 每日答案词表 — 释义+例句版
+# 格式:英文 <|> 释义①(中文 + 英文释义) <|> 例句① <|> 释义② <|> 例句② …
+
+student | 学生 (a person who studies) | The student asked a question about the lecture.
+support | ① v.支持、帮助 (help, back) | The charity supports homeless families. | ② v.支撑 (hold something in place) | The bridge is supported by thick steel columns.
+hospitality | 热情好客、酒店服务业 (a friendly welcome; the hotel industry) | The island is known for its warm hospitality.
+symbol | 象征、符号 (a sign that represents something) | The dove is a symbol of peace.
+teacher | 教师 (a person who teaches) | The teacher explained the rule clearly.
+therapy | 治疗、疗法 (treatment for illness) | The doctor recommended physical therapy for the knee.
+thunderstorm | 雷暴 (a storm with thunder and lightning) | The thunderstorm passed quickly overnight.
+foundation | ① 基础、地基 (the base of a building or idea) | The foundation of the building is very strong. | ② 基金会 (a charity organization) | The foundation gives scholarships to students. | ③ 基础、根据 (a basis) | Trust is the foundation of a good friendship.
+trash | 垃圾 (rubbish) | Please take the trash out after dinner.
+triangle | 三角形 (a shape with three sides) | The sign is shaped like a triangle.
+volcano | 火山 (a mountain that can erupt) | The volcano last erupted fifty years ago.
+weed | ① 杂草 (an unwanted plant) | The garden is full of weeds. | ② 除草 (remove weeds) | He weeded the vegetable beds this morning.
+wildlife | 野生动物 (wild animals) | The area protects rich wildlife.
+work | ① 工作 (a job or tasks) | She goes to work by bike. | ② 起作用 (function) | The medicine works within an hour. | ③ 作品 (a piece of art) | The gallery displays his latest works.
+world | 世界 (the earth and the people on it) | The internet connects people around the world.
+eclipse | ① 日食、月食 (a time when the sun or moon is hidden) | We watched the solar eclipse through special glasses. | ② 使黯然失色 (outshine) | The new star eclipsed all the others.
+developing | 发展中的 (growing; not yet developed) | The charity works in developing countries.
+rate | ① 比率、速度 (a number or speed) | The birth rate is falling in the city. | ② 费用、价格 (a cost or charge) | We agreed on a good rate for the room.
+deep | ① 深的 (going far down) | The lake is too deep for swimming. | ② 深刻的 (profound) | A deep understanding needs careful reading.
+context | 语境、背景 (the surrounding words or situation) | Guess the meaning of the word from the context.
+completion | 完成 (the act of finishing) | The completion of the bridge took four years.
+citizen | 公民 (a member of a country) | Every citizen has the right to vote.
+basis | 基础、依据 (a foundation) | The research provides a basis for the decision.
+cargo | 货物 (goods carried on a ship or plane) | The ship carried a heavy cargo of grain.
+advertising | 广告业、做广告 (promoting products) | Advertising attracts customers to the new brand.
+reusable | 可重复使用的 (able to be used again) | Bring a reusable bag when you shop.
+ozone | 臭氧 (the gas that protects the Earth) | The ozone layer shields us from the sun.
+infrastructure | 基础设施 (the basic structures of a country) | The city is investing in transport infrastructure.
+planet | 行星 (a world in space) | Earth is the only planet we live on.
+printing | 印刷 (making books and text) | Printing makes books cheap and available.
+companionship | 陪伴、友情 (being with someone) | Pets offer companionship to lonely people.
+stream | ① 小溪 (a small river) | Cool water flows in the mountain stream. | ② 流、一串 (a continuous flow) | A constant stream of cars passed the house.
+data | 数据 (facts and figures) | The researchers collected data from 500 people.
+rectangular | 长方形的 (having the shape of a rectangle) | The table has a rectangular top.
+disk | ① 圆片、圆盘 (a flat round object) | The frisbee is a plastic disc. | ② 光盘 (a compact disc) | She stores old photos on a disc.
+endangered | 濒危的 (at risk of disappearing) | Pandas were once an endangered species.
+fertiliser | 肥料 (a substance that feeds crops) | The farm spreads fertiliser on the fields.
+nutrient | 营养物 (a substance needed for health) | The leaf absorbs nutrients from the soil.
+growth | 生长 (the process of growing) | The growth of the plant depends on sunlight.
+cattle | 牛（总称） (cows kept for milk and meat) | The farmer keeps cattle for milk and beef.
+profession | 职业 (a job that needs training) | Teaching is a respected profession.
+visible | 可见的 (able to be seen) | The mountains are visible on a clear day.
+timing | 时机、时间安排 (choosing the right time) | The timing of the speech was perfect.
+tracking | 追踪 (following the movement of something) | The app helps with parcel tracking.
+prediction | 预测 (a statement about the future) | The weather prediction says rain tonight.
+plot | ① 情节 (the story of a book or film) | The plot of the novel is hard to follow. | ② 小块土地 (a piece of land) | They grow vegetables on a small plot.
+poetry | 诗歌 (poems as a form of art) | She writes poetry about nature.
+litter | ① 垃圾 (rubbish left in a public place) | Please don't drop litter on the beach. | ② 一窝幼崽 (a group of young animals) | The dog gave birth to a litter of puppies.
+air | 空气 (the gas around us) | Fresh air is good for your lungs.
+apology | 道歉 (saying you are sorry) | He made an apology for being late.
+charity | ① 慈善机构 (an organization that helps people) | The charity helps children in need. | ② 慈善 (kindness; giving help) | She plays music for charity events.
+cloud | 云 (a mass of water vapour in the sky) | Dark clouds gathered before the rain.
+coal | 煤 (a black fuel from the ground) | The factory once burnt coal for power.
+pleasure | 乐趣、愉快 (a feeling of enjoyment) | Reading brings her great pleasure.
+congratulation | 恭喜、祝贺 (a message of praise for success) | Please send my congratulations to the winner.
+Argentina | 阿根廷 (a country in South America) | She spent a year studying in Argentina.
+autumn | 秋天 (the season after summer) | Leaves turn red in autumn.
+ceremony | 典礼、仪式 (a formal event) | The award ceremony starts at six.
+Chinese | ① 中国的 (relating to China) | Chinese food is popular around the world. | ② 中文 (the Chinese language) | She has been learning Chinese for two years.
+cookery | 烹饪（技能） (the skill of cooking) | The school offers a cookery class on Fridays.
+dressing | ① 调味汁 (a sauce for salads) | The salad dressing is made of oil and vinegar. | ② 穿衣 (putting on clothes) | Dressing takes longer for a formal event.
+written | 书面的 (in writing) | You must submit a written report by Friday.
+French | ① 法国的 (relating to France) | The shop sells French bread and cheese. | ② 法语 (the French language) | He speaks French at home.
+watering | 浇水 (pouring water on plants) | Watering the garden early saves water.
+hungry | 饥饿的 (wanting food) | The children were hungry after the long walk.
+laptop | 笔记本电脑 (a portable computer) | She takes her laptop to the library.
+mistake | 错误 (a wrong action) | Everyone makes mistakes when learning.
+normal | 正常的 (usual, ordinary) | The school follows its normal schedule today.
+nursery | ① 托儿所、幼儿园 (a place that cares for small children) | The nursery cares for children under five. | ② 苗圃 (a place that grows plants) | The nursery sells young trees.
+oldest | 最年长的 (greatest in age) | The oldest building in town is the church.
+person | 人 (a human being) | Students should respect each person's view.
+private | 私人的 (not public) | The room offers a private bathroom and shower.
+purple | 紫色的 (a colour between red and blue) | The walls were painted a soft purple.
+rainbow | 彩虹 (an arc of colours in the sky) | A rainbow appeared after the rain.
+regular | ① 规律的、经常的 (happening often) | Regular exercise keeps you fit. | ② 常规的、标准的 (normal or standard) | I'll have the regular size, please.
+pressed | ① 被按下的 (pushed down) | The door opened when the button was pressed. | ② 压平的 (ironed flat) | He wore pressed trousers to the interview.
+prepared | 准备好的 (ready) | The team is prepared for any emergency.
+return | ① 返回 (come or go back) | She will return from the trip on Monday. | ② 归还 (give something back) | Please return the book to the library.
+monkey | 猴子 (a climbing animal with a long tail) | The monkey grabbed the banana.
+Scotland | 苏格兰 (a part of the United Kingdom) | Her family comes from Scotland.
+marriage | 婚姻 (the legal union of two people as partners) | Their marriage lasted thirty years.
+stripe | 条纹 (a long narrow band of colour) | The shirt has blue and white stripes.
+strong | ① 强壮、强大的 (powerful) | The strong wind bent the trees. | ② 强烈的 (intense) | She has a strong interest in science.
+hurry-up | 赶快 (do something quickly) | Hurry up or we will miss the train.
+subject | ① 学科 (a school subject) | Biology is her favourite subject. | ② 主题 (a topic) | The subject of the talk is healthy eating. | ③ 试验对象 (a participant in a study) | Each subject answered the same questions.
+frozen | 冰冻的 (very cold; turned to ice) | The frozen lake is dangerous to walk on.
+welcome | ① 欢迎 (greet someone kindly) | The hotel staff welcomed us warmly. | ② 受欢迎的 (received gladly) | You are always welcome in our home.
+excellent | 极好的 (very good) | She speaks excellent English.
+childhood | 童年 (the time when you are a child) | He spent his childhood in a small town.
+center | 中心、中央 (a middle point) | The shopping center is crowded at weekends.
+Canadian | 加拿大的 (relating to Canada) | The Canadian team arrived early for the match.
+absent | 缺席的 (not present) | Two students were absent from class today.
+sunset | 日落 (the setting of the sun) | We watched the sunset over the sea.
+clapping | 鼓掌 (hitting the hands together) | The audience clapping filled the hall.
+yellow | 黄色的 (a colour like lemons) | The yellow leaves covered the path.
+thousand | 一千 (the number 1,000) | A thousand people joined the parade.

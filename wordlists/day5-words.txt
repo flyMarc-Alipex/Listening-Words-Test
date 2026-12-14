@@ -1,0 +1,99 @@
+# Day P4-05 (day5) 每日答案词表 — 释义+例句版
+# 格式:英文 <|> 释义①(中文 + 英文释义) <|> 例句① <|> 释义② <|> 例句② …
+
+acid | ① 酸 (a corrosive chemical) | Vinegar contains a mild acid. | ② 酸性的 (sour; relating to acid) | Acid rain damages forests and buildings.
+agricultural | 农业的 (relating to farming) | The region's agricultural land feeds millions.
+antibiotics | 抗生素 (medicines that kill bacteria) | The doctor prescribed antibiotics for the infection.
+antifreeze | 防冻剂 (a liquid that lowers the freezing point) | Antifreeze stops the engine water from freezing.
+ash | 灰、灰烬 (the grey powder left after burning) | Volcanic ash covered the town.
+association | ① 协会 (an organization) | She joined the football association. | ② 关联 (a connection) | There is an association between sleep and health.
+audience | 观众、听众 (people watching or listening) | The audience applauded for several minutes.
+aware | 意识到的 (knowing something, conscious of) | Drivers must be aware of pedestrians.
+bacteria | 细菌 (microscopic organisms) | Some bacteria are useful for making yogurt.
+balance | ① 平衡 (a steady state) | A good diet keeps your body in balance. | ② 余额 (money in an account) | Check your bank balance before shopping.
+biography | 传记 (a written life story) | He wrote a biography of the famous scientist.
+carbon | 碳 (a chemical element) | Burning fuel releases carbon into the air.
+circulation | ① 循环 (the flow of blood) | Regular exercise improves blood circulation. | ② 发行量 (the number of copies sold) | The newspaper has a daily circulation of two million.
+community | 社区 (people living in an area) | The community built a new playground together.
+comparison | 比较 (the act of comparing) | In comparison with last year, prices rose slightly.
+concentrated | ① 浓缩的 (made stronger, undiluted) | The juice is too concentrated; add water. | ② 专注的 (giving full attention) | She stayed concentrated during the long exam.
+concrete | ① 混凝土 (a building material) | The bridge is built of steel and concrete. | ② 具体的 (specific, definite) | Give me a concrete example of the problem.
+confirmation | 确认 (an official statement confirming something) | The hotel sent a confirmation of our booking.
+convention | ① 大会、会议 (a large meeting) | Scientists gathered at the annual convention. | ② 惯例、常规 (a usual practice) | It is a convention to shake hands in business.
+conversation | 对话、交谈 (talking with someone) | She had a long conversation with her tutor.
+cosmetic | ① 化妆的、美容的 (relating to beauty products) | The factory makes cosmetic products from plant oil. | ② 表面的 (superficial) | The changes were only cosmetic.
+cosmetics | 化妆品 (beauty products) | The shop sells cosmetics for sensitive skin.
+course | ① 课程 (a series of lessons) | She is taking an English course this term. | ② 路线、过程 (a direction or path) | The river changed its course after the flood. | ③ 一道菜 (a part of a meal) | The main course was grilled fish.
+crop | ① 农作物 (plants grown for food) | Farmers harvest the wheat crop in summer. | ② 收成 (the amount harvested) | The dry spring reduced the crop this year.
+damp | ① 潮湿的 (slightly wet) | Wipe the damp table with a cloth. | ② 潮湿 (moisture) | Damp in the walls damaged the paint.
+definition | 定义 (an explanation of what a word means) | Look up the definition of the word in a dictionary.
+demonstration | ① 演示 (showing how something works) | The teacher gave a demonstration of the experiment. | ② 示威 (a public protest) | Thousands joined the demonstration in the square.
+diversity | 多样性 (a wide variety) | The region is known for the diversity of its wildlife.
+donation | 捐赠 (a gift to a charity) | The school received a large donation for new books.
+durable | 耐用的 (lasting a long time) | These boots are durable and waterproof.
+elastic | ① 有弹性的 (able to stretch) | The waistband is made of elastic material. | ② 橡皮筋 (an elastic band) | Tie the pile of letters with an elastic.
+error | 错误 (a mistake) | The report contains a calculation error.
+escape | ① 逃跑 (get away from a place) | The prisoners tried to escape at night. | ② 逃脱、逃避 (avoid something) | There is no escape from the heat in summer.
+fishing-net | 渔网 (a net used to catch fish) | The fishermen checked their fishing net at dawn.
+volcanic | 火山的 (relating to volcanoes) | Volcanic ash blocked the sunlight for days.
+guideline | 指南、指导方针 (a general rule or advice) | Follow the safety guidelines when using the equipment.
+hibernate | 冬眠 (sleep through the winter) | Some bears hibernate in mountain caves.
+immigration | 移民 (moving into a country to live) | The policy controls immigration at the border.
+intelligent | 聪明的、智能的 (clever; able to learn) | Dolphins are highly intelligent animals.
+surprising | 令人惊讶的 (causing surprise) | It is surprising how fast the water rose.
+iron | ① 铁 (a strong metal) | The bridge rails are made of iron. | ② 熨平 (press clothes with a hot iron) | He ironed his shirt before work.
+irrigation | 灌溉 (supplying water to crops) | Irrigation keeps the desert farms green.
+knowledge | 知识 (what a person knows) | Reading widely increases your knowledge.
+land-bridge | 陆桥 (a strip of land connecting areas) | Animals crossed the land bridge during the ice age.
+layer | 层 (a sheet of material) | A layer of ice covered the road.
+leak | ① n.泄漏 (an escape of liquid or gas) | A gas leak forced the building to close. | ② v.渗漏 (allow liquid through) | The old pipe leaks water.
+structure | 结构 (the way parts are arranged) | The structure of the report is clear.
+legal | 合法的 (allowed by law) | Smoking is not legal in public buildings.
+listening | 听力 (the skill of understanding speech) | Daily listening practice improves comprehension.
+manufacturing | 制造业 (the production of goods) | The region's manufacturing uses imported materials.
+memory | ① 记忆力、记忆 (the ability to remember) | She has a good memory for names. | ② 内存 (computer storage) | The phone has 128 GB of memory. | ③ 回忆 (something remembered) | The old photos brought back happy memories.
+metal | 金属 (a hard shiny material) | The roof is made of lightweight metal.
+scenario | 情景、局面 (a possible situation) | In the worst scenario, the train is delayed for hours.
+sandy | 沙的、多沙的 (covered with sand) | The sandy beach stretches for kilometres.
+saliva | 唾液 (the liquid in the mouth) | Saliva helps break down food.
+morality | 道德 (principles of right and wrong) | The story raises questions about morality.
+mould | ① 霉菌 (a fungus) | Damp walls grow mould quickly. | ② 模具 (a shape for making things) | The chocolate is poured into a mould. | ③ 塑造 (shape something) | She moulded the clay into a bowl.
+nitrogen | 氮气、氮 (a chemical element in the air) | Plants absorb nitrogen from the soil.
+object | ① 物体、物品 (a thing) | The museum displays objects from ancient times. | ② 反对 (disagree with) | Many residents objected to the new road.
+organization | 组织、机构 (a group or arrangement) | A charity organization runs the shelter.
+performance | ① 表现 (how well someone does something) | The athlete's performance broke the record. | ② 演出、表演 (a show for an audience) | The school puts on a performance every spring.
+personality | 个性、性格 (a person's character) | She has a warm and friendly personality.
+pest | 害虫 (a harmful insect) | The farm uses natural ways to control pests.
+retain | 保留 (keep something) | Modern buildings must retain heat in winter.
+poison | ① 毒药 (a harmful substance) | The liquid is a poison to insects. | ② 毒害 (harm with poison) | The waste poisoned the river.
+residential | 住宅的 (relating to homes and houses) | The street is quiet because it is residential.
+product | 产品 (a thing that is produced) | The company sells dairy products.
+production | ① 生产 (the making of goods) | Production will double when the new line opens. | ② 产量 (the amount produced) | This year's grain production set a record.
+proof | 证据 (evidence) | There is no proof that the theory is correct.
+quantity | 数量 (an amount) | The recipe needs a small quantity of salt.
+profitable | 盈利的 (making a profit) | The cafe became profitable within a year.
+radar | 雷达 (a device that detects objects) | The pilot watched the storm on the radar.
+rainfall | 降雨量 (the amount of rain) | The region receives heavy rainfall in July.
+reading | 阅读 (the act of reading) | Daily reading improves both speed and vocabulary.
+recall | ① 回想、回忆 (remember) | She can recall every detail of the trip. | ② 召回 (withdraw a product) | The company announced a recall of the faulty batteries.
+record | ① 记录 (a written account of facts) | The doctor kept a record of my blood pressure. | ② 录制 (capture sound or image) | We recorded the whole concert. | ③ 纪录 (the best performance) | The jumper broke the world record.
+priority | 优先事项 (the most important thing) | Safety is the first priority for the event.
+regulation | 规定 (an official rule) | The new regulation limits traffic in the centre.
+relaxation | 放松 (a state of resting) | Deep breathing brings instant relaxation.
+research | 研究 (careful study) | The lab carries out research on plant growth.
+passive | 被动的 (not active) | Passive smoking also harms your health.
+oxygen | 氧气 (the gas people breathe) | Trees release oxygen into the air.
+monument | 纪念碑、遗迹 (a building that remembers something) | The ancient monument attracts many visitors.
+moisture | 水分、湿气 (a small amount of water) | Moisture in the air makes the wall damp.
+sensitive | ① 敏感的 (easily affected) | Her skin is sensitive to strong soap. | ② 灵敏的 (able to detect small changes) | The camera has a sensitive light sensor.
+migrate | 迁徙、移居 (move to another place) | Many birds migrate south in autumn.
+source | 来源 (where something comes from) | The river is the source of the town's water.
+long-term | 长期的 (lasting a long time) | Regular saving brings long-term benefits.
+logic | 逻辑 (clear reasoning) | The argument follows a clear logic.
+standard | 标准 (a level expected) | The work meets the school's high standard.
+state | ① 状态 (a condition) | The building is in a bad state of repair. | ② 国家 (a country or nation) | The state controls the price of fuel. | ③ 陈述 (say formally) | The report states the facts clearly.
+statue | 雕像 (a sculpture of a person) | A statue of the founder stands in the square.
+labor | 劳动、劳动力 (work; workers) | The project required months of manual labor.
+storage | 储存、仓库 (keeping things) | The farm builds a new storage for grain.
+instinctive | 本能的 (natural, not learned) | Birds build nests by instinctive behaviour.
+strategy | 策略 (a plan for achieving goals) | The team needs a new strategy for the final match.
